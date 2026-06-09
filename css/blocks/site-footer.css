@@ -1,0 +1,74 @@
+.site-footer {
+  background: #09090b;
+  padding: 44px 20px 22px;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.site-footer__wrap {
+  max-width: 1140px;
+  margin: 0 auto;
+}
+
+.site-footer__row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 28px;
+  margin-bottom: 36px;
+}
+
+.site-footer__about {
+  max-width: 300px;
+}
+
+.site-footer__brand {
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: #fafaf9;
+  text-decoration: none;
+  display: inline-block;
+  margin-bottom: 10px;
+}
+
+.site-footer__about-text {
+  color: #71717a;
+  font-size: 0.88rem;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.site-footer__heading {
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #a1a1aa;
+  margin: 0 0 14px;
+}
+
+.site-footer__links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.site-footer__link {
+  color: #a1a1aa;
+  text-decoration: none;
+  font-size: 0.92rem;
+  display: block;
+  padding: 5px 0;
+  transition: color 0.2s;
+}
+
+.site-footer__link:hover {
+  color: #34d399;
+}
+
+.site-footer__copy {
+  padding-top: 22px;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  text-align: center;
+  color: #52525b;
+  font-size: 0.84rem;
+}

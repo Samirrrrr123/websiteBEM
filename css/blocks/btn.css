@@ -1,0 +1,42 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 13px 26px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border-radius: 10px;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s, background 0.2s;
+  font-family: inherit;
+}
+
+.btn--accent {
+  background: linear-gradient(135deg, #34d399, #10b981);
+  color: #052e16;
+  box-shadow: 0 4px 18px rgba(52, 211, 153, 0.3);
+}
+
+.btn--accent:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(52, 211, 153, 0.4);
+}
+
+.btn--outline {
+  background: transparent;
+  color: #fafaf9;
+  border: 2px solid rgba(250, 250, 249, 0.25);
+}
+
+.btn--outline:hover {
+  border-color: #a78bfa;
+  color: #a78bfa;
+  transform: translateY(-2px);
+}
+
+.btn--full {
+  width: 100%;
+}

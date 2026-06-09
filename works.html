@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Работы PixelForge — проекты с БЭМ-вёрсткой.">
+  <title>PixelForge — Работы</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="layout">
+  <header class="navbar">
+    <div class="navbar__inner">
+      <a href="index.html" class="navbar__brand">Pixel<span class="navbar__brand-mark">Forge</span></a>
+      <button class="navbar__toggle" type="button" aria-label="Открыть меню" aria-expanded="false">
+        <span class="navbar__toggle-bar"></span>
+        <span class="navbar__toggle-bar"></span>
+        <span class="navbar__toggle-bar"></span>
+      </button>
+      <nav>
+        <ul class="navbar__menu">
+          <li><a href="index.html" class="navbar__item-link">Главная</a></li>
+          <li><a href="about.html" class="navbar__item-link">О студии</a></li>
+          <li><a href="works.html" class="navbar__item-link navbar__item-link--current">Работы</a></li>
+          <li><a href="contact.html" class="navbar__item-link">Связь</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="layout__body">
+    <section class="inner-hero">
+      <h1 class="inner-hero__title">Работы</h1>
+      <p class="inner-hero__text">
+        Подборка учебных и коммерческих проектов с модульной CSS-архитектурой.
+      </p>
+    </section>
+
+    <div class="layout__content">
+      <div class="layout__grid">
+        <article class="work-card">
+          <img class="work-card__image" src="images/works/work-1.svg" alt="Сайт GreenMarket" width="600" height="450" loading="lazy">
+          <div class="work-card__info">
+            <h3 class="work-card__name">GreenMarket</h3>
+            <span class="work-card__meta">Интернет-магазин · БЭМ</span>
+          </div>
+        </article>
+        <article class="work-card">
+          <img class="work-card__image" src="images/works/work-2.svg" alt="Лендинг FitTrack" width="600" height="450" loading="lazy">
+          <div class="work-card__info">
+            <h3 class="work-card__name">FitTrack</h3>
+            <span class="work-card__meta">Лендинг · Адаптив</span>
+          </div>
+        </article>
+        <article class="work-card">
+          <img class="work-card__image" src="images/works/work-3.svg" alt="Портал EduHub" width="600" height="450" loading="lazy">
+          <div class="work-card__info">
+            <h3 class="work-card__name">EduHub</h3>
+            <span class="work-card__meta">Образование · 5 страниц</span>
+          </div>
+        </article>
+        <article class="work-card">
+          <img class="work-card__image" src="images/works/work-4.svg" alt="Блог ByteLog" width="600" height="450" loading="lazy">
+          <div class="work-card__info">
+            <h3 class="work-card__name">ByteLog</h3>
+            <span class="work-card__meta">Блог · GitHub Pages</span>
+          </div>
+        </article>
+        <article class="work-card">
+          <img class="work-card__image" src="images/works/work-5.svg" alt="Портфолио LensArt" width="600" height="450" loading="lazy">
+          <div class="work-card__info">
+            <h3 class="work-card__name">LensArt</h3>
+            <span class="work-card__meta">Портфолио · Минимализм</span>
+          </div>
+        </article>
+        <article class="work-card">
+          <img class="work-card__image" src="images/works/work-6.svg" alt="Сайт PixelForge" width="600" height="450" loading="lazy">
+          <div class="work-card__info">
+            <h3 class="work-card__name">PixelForge</h3>
+            <span class="work-card__meta">Текущий проект · БЭМ</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__wrap">
+      <div class="site-footer__row">
+        <div class="site-footer__about">
+          <a href="index.html" class="site-footer__brand">PixelForge</a>
+          <p class="site-footer__about-text">Digital-студия. Многостраничные сайты на методологии БЭМ.</p>
+        </div>
+        <div>
+          <h3 class="site-footer__heading">Разделы</h3>
+          <ul class="site-footer__links">
+            <li><a href="index.html" class="site-footer__link">Главная</a></li>
+            <li><a href="about.html" class="site-footer__link">О студии</a></li>
+            <li><a href="works.html" class="site-footer__link">Работы</a></li>
+            <li><a href="contact.html" class="site-footer__link">Связь</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="site-footer__copy">
+        <p>&copy; 2026 PixelForge. Учебный проект — Самир.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

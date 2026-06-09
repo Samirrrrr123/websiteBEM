@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="О студии PixelForge — команда, миссия и методология БЭМ.">
+  <title>PixelForge — О студии</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="layout">
+  <header class="navbar">
+    <div class="navbar__inner">
+      <a href="index.html" class="navbar__brand">Pixel<span class="navbar__brand-mark">Forge</span></a>
+      <button class="navbar__toggle" type="button" aria-label="Открыть меню" aria-expanded="false">
+        <span class="navbar__toggle-bar"></span>
+        <span class="navbar__toggle-bar"></span>
+        <span class="navbar__toggle-bar"></span>
+      </button>
+      <nav>
+        <ul class="navbar__menu">
+          <li><a href="index.html" class="navbar__item-link">Главная</a></li>
+          <li><a href="about.html" class="navbar__item-link navbar__item-link--current">О студии</a></li>
+          <li><a href="works.html" class="navbar__item-link">Работы</a></li>
+          <li><a href="contact.html" class="navbar__item-link">Связь</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="layout__body">
+    <section class="inner-hero">
+      <h1 class="inner-hero__title">О студии</h1>
+      <p class="inner-hero__text">
+        Мы учимся проектировать интерфейсы так, чтобы CSS оставался понятным и масштабируемым.
+      </p>
+    </section>
+
+    <div class="layout__content">
+      <div class="story">
+        <div class="story__text">
+          <p>
+            <strong>PixelForge</strong> — учебный проект, созданный для дисциплины
+            «Проектирование систем. Архитектурные подходы». Главная цель — показать
+            методологию БЭМ на реальном многостраничном сайте.
+          </p>
+          <p>
+            Вместо хаотичных селекторов мы используем блоки с элементами и модификаторами:
+            стили лежат в отдельных файлах, имена классов однозначны, компоненты легко переносить.
+          </p>
+          <p>
+            Сайт включает четыре страницы, адаптивное меню, форму обратной связи
+            и автоматическую публикацию на GitHub Pages.
+          </p>
+        </div>
+        <div class="story__figure" aria-hidden="true">💡</div>
+      </div>
+
+      <header class="block__head" style="margin-bottom: 36px;">
+        <span class="block__eyebrow" style="color: #34d399;">Команда</span>
+        <h2 class="block__title" style="color: #fafaf9;">Разработчики</h2>
+      </header>
+
+      <div class="layout__grid">
+        <article class="member">
+          <div class="member__photo">А</div>
+          <h3 class="member__name">Алексей Воронов</h3>
+          <p class="member__position">Frontend-разработчик</p>
+          <p class="member__info">Вёрстка по БЭМ, адаптивные макеты и оптимизация интерфейсов.</p>
+        </article>
+        <article class="member">
+          <div class="member__photo">М</div>
+          <h3 class="member__name">Мария Соколова</h3>
+          <p class="member__position">UI-дизайнер</p>
+          <p class="member__info">Прототипы, цветовые схемы и визуальная система компонентов.</p>
+        </article>
+        <article class="member">
+          <div class="member__photo">Д</div>
+          <h3 class="member__name">Дмитрий Козлов</h3>
+          <p class="member__position">Верстальщик</p>
+          <p class="member__info">Семантическая разметка, кроссбраузерность и GitHub Pages.</p>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__wrap">
+      <div class="site-footer__row">
+        <div class="site-footer__about">
+          <a href="index.html" class="site-footer__brand">PixelForge</a>
+          <p class="site-footer__about-text">Digital-студия. Многостраничные сайты на методологии БЭМ.</p>
+        </div>
+        <div>
+          <h3 class="site-footer__heading">Разделы</h3>
+          <ul class="site-footer__links">
+            <li><a href="index.html" class="site-footer__link">Главная</a></li>
+            <li><a href="about.html" class="site-footer__link">О студии</a></li>
+            <li><a href="works.html" class="site-footer__link">Работы</a></li>
+            <li><a href="contact.html" class="site-footer__link">Связь</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="site-footer__copy">
+        <p>&copy; 2026 PixelForge. Учебный проект — Самир.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
